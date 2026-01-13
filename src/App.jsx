@@ -1,11 +1,11 @@
 import './App.css'
-import Project from './Project.jsx'
-import People from './people.jsx'
-import SetBtn from './event.jsx'
-import Gallery from './setStatus.jsx'
-import MovingDot from './mouse.jsx'
-import Form from './zhankaiObj.jsx'
-import List from './setArray.jsx'
+import Project from './statesInit/Project.jsx'
+import People from './statesInit/people.jsx'
+import SetBtn from './statesInit/event.jsx'
+import Gallery from './statesInit/setStatus.jsx'
+import MovingDot from './statesInit/mouse.jsx'
+import Form from './statesInit/zhankaiObj.jsx'
+import List from './statesInit/setArray.jsx'
 
 
 let fruit = '草莓'
